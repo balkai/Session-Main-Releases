@@ -1,19 +1,19 @@
 [
   {
-    "AssemblyVersion": "0.6.19.0",
-    "Author": "balkai",
-    "DalamudApiLevel": 15,
-    "ApplicableVersion": "any",
-    "Description": "Local FC management and read-only AutoRetainer fleet reports.",
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.19.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.19.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.21.0/latest.zip",
     "Name": "Session-Main",
-    "InternalName": "SessionMain",
-    "LastUpdate": 1797457812,
-    "IsTestingExclusive": false,
-    "IsHide": false,
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.19.0/latest.zip",
+    "ApplicableVersion": "any",
+    "Punchline": "Multi-client FC management",
+    "AssemblyVersion": "0.6.21.0",
+    "DalamudApiLevel": 15,
+    "Description": "Local FC management and read-only AutoRetainer fleet reports.",
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.21.0/latest.zip",
     "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
-    "Punchline": "Multi-client FC management"
+    "InternalName": "SessionMain",
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797459507,
+    "IsHide": false,
+    "Author": "balkai",
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.21.0/latest.zip"
   }
 ]
