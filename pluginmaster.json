@@ -13,6 +13,9 @@
     "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
     "Description": "Local FC management and read-only AutoRetainer fleet reports.",
     "IsHide": false,
-    "IsTestingExclusive": true
+    "IsTestingExclusive": true,
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.4.0.0/latest.zip",
+    "TestingAssemblyVersion": "0.4.0.0",
+    "TestingDalamudApiLevel": 15
   }
 ]
