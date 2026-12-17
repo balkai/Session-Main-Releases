@@ -1,20 +1,20 @@
 [
   {
-    "Description": "Regional shopping list, cached market offers and Lifestream travel.",
-    "DalamudApiLevel": 15,
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.1.4.0/latest.zip",
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.1.4.0/latest.zip",
-    "ApplicableVersion": "any",
-    "InternalName": "SessionShop",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.1.5.0/latest.zip",
+    "LastUpdate": 1797521640,
     "IsHide": false,
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.1.4.0/latest.zip",
-    "Author": "balkai",
-    "AssemblyVersion": "0.1.4.0",
-    "LastUpdate": 1797521209,
     "Punchline": "Regional market shopping",
-    "Name": "Session-Shop",
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.1.5.0/latest.zip",
+    "Description": "Regional shopping list, cached market offers and Lifestream travel.",
     "IsTestingExclusive": false,
-    "RepoUrl": "https://github.com/balkai/Session-Main-Releases"
+    "ApplicableVersion": "any",
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.1.5.0/latest.zip",
+    "AssemblyVersion": "0.1.5.0",
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "Name": "Session-Shop",
+    "DalamudApiLevel": 15,
+    "Author": "balkai",
+    "InternalName": "SessionShop"
   },
   {
     "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.44.0/latest.zip",
