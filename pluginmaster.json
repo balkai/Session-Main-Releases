@@ -1,5 +1,22 @@
 [
   {
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "Author": "balkai",
+    "Name": "Session-Main",
+    "Description": "Local FC management and read-only AutoRetainer fleet reports.",
+    "AssemblyVersion": "0.6.45.0",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.45.0/latest.zip",
+    "ApplicableVersion": "any",
+    "LastUpdate": 1797533152,
+    "DalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.45.0/latest.zip",
+    "Punchline": "Multi-client FC management",
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.45.0/latest.zip",
+    "IsTestingExclusive": false,
+    "IsHide": false,
+    "InternalName": "SessionMain"
+  },
+  {
     "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.2.18.0/latest.zip",
     "AssemblyVersion": "0.2.18.0",
     "LastUpdate": 1797532188,
@@ -15,22 +32,5 @@
     "IsHide": false,
     "Author": "balkai",
     "Description": "Regional shopping list, cached market offers and Lifestream travel."
-  },
-  {
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.44.0/latest.zip",
-    "DalamudApiLevel": 15,
-    "Name": "Session-Main",
-    "Description": "Local FC management and read-only AutoRetainer fleet reports.",
-    "LastUpdate": 1797518799,
-    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.44.0/latest.zip",
-    "ApplicableVersion": "any",
-    "InternalName": "SessionMain",
-    "Author": "balkai",
-    "AssemblyVersion": "0.6.44.0",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "Punchline": "Multi-client FC management",
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.44.0/latest.zip"
   }
 ]
