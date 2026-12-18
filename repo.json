@@ -1,20 +1,20 @@
 [
   {
-    "DalamudApiLevel": 15,
-    "ApplicableVersion": "any",
-    "Description": "Coordinated housing travel, verified ticket tracking and result checks. Checkbox test only. Leave other dialog automation off and use individual Bid. Confirm stays manual.",
-    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
-    "Punchline": "Coordinated housing travel, FC bidding and results",
-    "AssemblyVersion": "0.3.5.0",
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.5.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.6.0/latest.zip",
     "Name": "Session-Bid",
-    "IsHide": false,
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.5.0/latest.zip",
-    "LastUpdate": 1797610245,
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.6.0/latest.zip",
+    "LastUpdate": 1797610713,
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.6.0/latest.zip",
     "Author": "balkai",
+    "AssemblyVersion": "0.3.6.0",
     "InternalName": "SessionBid",
+    "IsHide": false,
+    "Description": "Coordinated housing travel, verified ticket tracking and result checks. Bid and Bid All automatically confirm FC-only deposits and spend gil. Disable other dialog automation.",
+    "Punchline": "Coordinated housing travel, FC bidding and results",
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.5.0/latest.zip"
+    "ApplicableVersion": "any"
   },
   {
     "LastUpdate": 1797554707,
