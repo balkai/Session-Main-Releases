@@ -1,20 +1,20 @@
 [
   {
-    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.47.0/latest.zip",
-    "Name": "Session Core",
-    "Description": "A personal software package. No public support is provided.",
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.47.0/latest.zip",
-    "Author": "balkai",
-    "AssemblyVersion": "0.6.47.0",
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.47.0/latest.zip",
-    "Punchline": "Personal utility module",
-    "InternalName": "SessionMain",
-    "IsHide": false,
-    "LastUpdate": 1797623345,
+    "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
+    "IsHide": false,
+    "Name": "Session Core",
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.48.0/latest.zip",
+    "Description": "A personal software package. No public support is provided.",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.48.0/latest.zip",
     "IsTestingExclusive": false,
-    "ApplicableVersion": "any"
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.48.0/latest.zip",
+    "Punchline": "Personal utility module",
+    "Author": "balkai",
+    "InternalName": "SessionMain",
+    "LastUpdate": 1797624085,
+    "AssemblyVersion": "0.6.48.0"
   },
   {
     "IsTestingExclusive": false,
