@@ -1,20 +1,20 @@
 [
   {
-    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "LastUpdate": 1797554707,
     "Author": "balkai",
-    "Name": "Session-Main",
-    "Description": "Local FC management and read-only AutoRetainer fleet reports.",
-    "AssemblyVersion": "0.6.45.0",
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.45.0/latest.zip",
+    "InternalName": "SessionMain",
     "ApplicableVersion": "any",
-    "LastUpdate": 1797533152,
+    "AssemblyVersion": "0.6.46.0",
+    "Name": "Session-Main",
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.46.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.46.0/latest.zip",
     "DalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.45.0/latest.zip",
-    "Punchline": "Multi-client FC management",
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.45.0/latest.zip",
-    "IsTestingExclusive": false,
     "IsHide": false,
-    "InternalName": "SessionMain"
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.46.0/latest.zip",
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "IsTestingExclusive": false,
+    "Description": "Automatic multi-client launch support, FC creation assistance, window controls, trusted LAN discovery and fleet/finance reports.",
+    "Punchline": "Multi-client FC management"
   },
   {
     "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.2.18.0/latest.zip",
