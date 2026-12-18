@@ -1,20 +1,20 @@
 [
   {
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.3.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.3.0/latest.zip",
-    "IsHide": false,
-    "Description": "Coordinated housing travel, verified ticket tracking and result checks. Bid All can spend gil for the current FC on local and paired clients.",
-    "Author": "balkai",
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.3.0/latest.zip",
-    "Punchline": "Coordinated housing travel, FC bidding and results",
-    "AssemblyVersion": "0.3.3.0",
-    "Name": "Session-Bid",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.4.0/latest.zip",
     "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
-    "InternalName": "SessionBid",
+    "AssemblyVersion": "0.3.4.0",
     "IsTestingExclusive": false,
-    "DalamudApiLevel": 15,
+    "Name": "Session-Bid",
+    "LastUpdate": 1797608055,
+    "IsHide": false,
+    "Punchline": "Coordinated housing travel, FC bidding and results",
+    "Description": "Coordinated housing travel, verified ticket tracking and result checks. Bid All can spend gil for the current FC on local and paired clients.",
     "ApplicableVersion": "any",
-    "LastUpdate": 1797597074
+    "Author": "balkai",
+    "DalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.4.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.4.0/latest.zip",
+    "InternalName": "SessionBid"
   },
   {
     "LastUpdate": 1797554707,
