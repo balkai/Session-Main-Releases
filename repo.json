@@ -1,5 +1,22 @@
 [
   {
+    "LastUpdate": 1797624217,
+    "Description": "A personal software package. No public support is provided.",
+    "Author": "balkai",
+    "DalamudApiLevel": 15,
+    "Punchline": "Personal utility module",
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/b-0.4.5.0/latest.zip",
+    "ApplicableVersion": "any",
+    "Name": "Session B",
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "InternalName": "SessionBid",
+    "IsHide": false,
+    "AssemblyVersion": "0.4.5.0",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/b-0.4.5.0/latest.zip",
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/b-0.4.5.0/latest.zip"
+  },
+  {
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IsHide": false,
@@ -15,23 +32,6 @@
     "InternalName": "SessionMain",
     "LastUpdate": 1797624085,
     "AssemblyVersion": "0.6.48.0"
-  },
-  {
-    "IsTestingExclusive": false,
-    "InternalName": "SessionBid",
-    "Punchline": "Personal utility module",
-    "Name": "Session B",
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.4.0/latest.zip",
-    "Description": "A personal software package. No public support is provided.",
-    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
-    "IsHide": false,
-    "Author": "balkai",
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.4.0/latest.zip",
-    "DalamudApiLevel": 15,
-    "LastUpdate": 1797621647,
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.4.0/latest.zip",
-    "AssemblyVersion": "0.4.4.0",
-    "ApplicableVersion": "any"
   },
   {
     "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.2.18.0/latest.zip",
