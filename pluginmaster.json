@@ -1,20 +1,20 @@
 [
   {
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.3.0/latest.zip",
-    "LastUpdate": 1797619828,
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.3.0/latest.zip",
-    "Name": "Session-Bid",
-    "InternalName": "SessionBid",
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.3.0/latest.zip",
-    "Description": "Manual, Semi Auto and Full Auto housing lottery runs. Travel can rebuild vnavmesh and spend teleport gil. Bidding spends gil. Pause other automation.",
-    "Author": "balkai",
-    "DalamudApiLevel": 15,
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.4.3.0",
     "IsTestingExclusive": false,
+    "InternalName": "SessionBid",
     "Punchline": "Coordinated housing travel, FC bidding and results",
+    "Name": "Session-Bid",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.4.0/latest.zip",
+    "Description": "Manual, Semi Auto and Full Auto housing lottery runs. Travel can rebuild vnavmesh and spend teleport gil. Bidding spends gil. Pause other automation.",
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
     "IsHide": false,
-    "RepoUrl": "https://github.com/balkai/Session-Main-Releases"
+    "Author": "balkai",
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.4.0/latest.zip",
+    "DalamudApiLevel": 15,
+    "LastUpdate": 1797621647,
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.4.0/latest.zip",
+    "AssemblyVersion": "0.4.4.0",
+    "ApplicableVersion": "any"
   },
   {
     "LastUpdate": 1797554707,
