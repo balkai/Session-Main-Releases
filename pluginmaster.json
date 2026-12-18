@@ -1,5 +1,22 @@
 [
   {
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.47.0/latest.zip",
+    "Name": "Session-Main",
+    "Description": "Automatic multi-client launch support, FC creation assistance, window controls, trusted LAN discovery and fleet/finance reports.",
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.47.0/latest.zip",
+    "Author": "balkai",
+    "AssemblyVersion": "0.6.47.0",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.47.0/latest.zip",
+    "Punchline": "Multi-client FC management",
+    "InternalName": "SessionMain",
+    "IsHide": false,
+    "LastUpdate": 1797623345,
+    "DalamudApiLevel": 15,
+    "IsTestingExclusive": false,
+    "ApplicableVersion": "any"
+  },
+  {
     "IsTestingExclusive": false,
     "InternalName": "SessionBid",
     "Punchline": "Coordinated housing travel, FC bidding and results",
@@ -15,23 +32,6 @@
     "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.4.4.0/latest.zip",
     "AssemblyVersion": "0.4.4.0",
     "ApplicableVersion": "any"
-  },
-  {
-    "LastUpdate": 1797554707,
-    "Author": "balkai",
-    "InternalName": "SessionMain",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.6.46.0",
-    "Name": "Session-Main",
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.46.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.46.0/latest.zip",
-    "DalamudApiLevel": 15,
-    "IsHide": false,
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/0.6.46.0/latest.zip",
-    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
-    "IsTestingExclusive": false,
-    "Description": "Automatic multi-client launch support, FC creation assistance, window controls, trusted LAN discovery and fleet/finance reports.",
-    "Punchline": "Multi-client FC management"
   },
   {
     "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/shop-0.2.18.0/latest.zip",
