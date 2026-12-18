@@ -1,5 +1,22 @@
 [
   {
+    "InternalName": "SessionBid",
+    "IsTestingExclusive": false,
+    "AssemblyVersion": "0.1.0.0",
+    "Punchline": "Assisted FC housing lottery with manual confirmation",
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.1.0.0/latest.zip",
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "Author": "balkai",
+    "ApplicableVersion": "any",
+    "IsHide": false,
+    "Name": "Session-Bid",
+    "LastUpdate": 1797557160,
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.1.0.0/latest.zip",
+    "Description": "Review FC housing assignments, request travel, open nearby placards and record entries across local clients. Confirm entries yourself in game.",
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.1.0.0/latest.zip"
+  },
+  {
     "LastUpdate": 1797554707,
     "Author": "balkai",
     "InternalName": "SessionMain",
