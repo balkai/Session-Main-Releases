@@ -1,20 +1,20 @@
 [
   {
-    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.2.1.0/latest.zip",
-    "Description": "Review FC housing assignments, request travel, open nearby placards and record tickets. Optional LAN sync for OCE. Confirm entries yourself in game.",
-    "ApplicableVersion": "any",
-    "AssemblyVersion": "0.2.1.0",
-    "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.2.1.0/latest.zip",
-    "InternalName": "SessionBid",
-    "Punchline": "Assisted FC housing lottery with manual confirmation",
-    "DalamudApiLevel": 15,
-    "LastUpdate": 1797583317,
+    "DownloadLinkUpdate": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.0.0/latest.zip",
     "Name": "Session-Bid",
-    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
+    "Description": "Compact controls for FC lottery travel, supervised FC deposits and result checks. Optional LAN coordination. Bid can spend gil on the selected client.",
     "Author": "balkai",
+    "DownloadLinkInstall": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.0.0/latest.zip",
+    "InternalName": "SessionBid",
+    "AssemblyVersion": "0.3.0.0",
+    "Punchline": "Coordinated housing travel, FC bidding and results",
+    "ApplicableVersion": "any",
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.3.0.0/latest.zip",
+    "LastUpdate": 1797589995,
+    "RepoUrl": "https://github.com/balkai/Session-Main-Releases",
     "IsHide": false,
-    "DownloadLinkTesting": "https://github.com/balkai/Session-Main-Releases/releases/download/bid-0.2.1.0/latest.zip"
+    "DalamudApiLevel": 15
   },
   {
     "LastUpdate": 1797554707,
